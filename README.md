@@ -113,11 +113,22 @@ Raw data: [`data/daily.csv`](data/daily.csv) (SKHY) · [`data/btc-daily.csv`](da
 | Day | Days since the bot went live (SKHY: 3 Aug 2026 = Day 1, BTC: 6 Nov 2026 = Day 1). |
 | Step | How many of the ladder's orders are filled, e.g. `7/10`. A DCA ladder adds to the position as price moves against it. |
 | Avg entry | Average entry price of the open position. |
-| Unrealized | Open P&L in USDT and as % of margin, as the stream shows it. A DCA bot can sit deep in the red while it waits for a bounce. |
+| Unrealized | Open P&L in USDT and as % of the margin currently locked in the open position, as the stream shows it. Not % of the bot's budget and not % of the account (see below). A DCA bot can sit deep in the red while it waits for a bounce. |
 | Liquidation | Estimated liquidation price shown by the exchange. |
 | TPs (7d), Realized (7d) | SKHY: take-profits closed and realized P&L over the last 7 days, as the stream shows it. |
 | Size (BTC) | BTC: size of the open position. |
 | Cycles closed, TPs, SLs, Realized (all time) | BTC: ladder cycles closed since Day 1, how many ended at take-profit or stop-loss, and the realized P&L. |
+
+### What the Unrealized % means
+
+The % is the exchange's own figure: open P&L divided by the margin that is in the position right now. That margin grows as more ladder steps fill, so the % is not a share of the bot's budget or of the account, and it can go past −100% without a liquidation.
+
+| Bot | Budget set for the bot (current setting) | Leverage |
+| --- | ---: | ---: |
+| SKHY bot | 2,800 USDT | 5x |
+| BTC bot | 1,400 USDT | 5x |
+
+Example: on 18 Oct 2026 the SKHY bot showed −1,473.74 USDT (−91.8%). That is −91.8% of about 1,605 USDT of margin in the position at step 9/10, not −91.8% of the account. The exchange's estimated liquidation price that day was 87.01 against a market price of 134.31, and the position was not liquidated. The budget is a bot setting, not a wallet balance; wallet balances are still never recorded.
 
 Want to see how the average entry and liquidation move as a ladder fills? Try the free [DCA Ladder Calculator](https://blitztrading.github.io/dca-ladder-calculator/).
 
