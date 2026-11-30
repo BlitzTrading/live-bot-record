@@ -147,7 +147,7 @@ Trading involves risk of loss, including your whole margin. Nothing here is fina
 ## Follow Blitz
 
 - YouTube: [24/7 live bot (English)](https://www.youtube.com/@BlitzTradingLive/live) · [24/7 live bot (Spanish)](https://www.youtube.com/@BlitzCriptoES/live) · [Blitz Crypto Lab](https://www.youtube.com/@BlitzCryptoLab)
-- Telegram: [Official](https://t.me/Official_Blitz_Trading_bot) · [Live updates](https://t.me/BlitzTradingLive)
+- Telegram: [Guide bot](https://t.me/BlitzTradingGuide_bot) · [Support](https://t.me/Blitz_Help)
 - X: [@Blitz_trade_bot](https://x.com/Blitz_trade_bot) · [@Blitz_Market_Up](https://x.com/Blitz_Market_Up)
 - Threads: [@blitztradebot](https://www.threads.com/@blitztradebot) · [@blitz_partner](https://www.threads.com/@blitz_partner)
 - Instagram: [@blitz_news_26](https://www.instagram.com/blitz_news_26/)
