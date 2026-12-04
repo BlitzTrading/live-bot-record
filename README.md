@@ -79,10 +79,11 @@ Two [Blitz](https://www.blitz-trading.com/?utm_source=github&utm_medium=repo&utm
 BTCUSDT 5x long, 18-step ladder, +1.5% take-profit, no stop-loss. Read once a day from the bot's Blitz dashboard, the same screen the [Spanish 24/7 stream](https://www.youtube.com/@BlitzCriptoES/live) shows (the stream started on 10 Nov 2026; earlier rows were read from the dashboard directly). Counts and realized P&L are all-time since Day 1.
 
 <!-- BTC:START -->
-**Day 28** · last snapshot 2026-12-03 13:47 KST
+**Day 29** · last snapshot 2026-12-04 13:41 KST
 
 | Date (KST) | Day | Position | Step | Avg entry | Size (BTC) | Cycles closed | TPs | SLs | Realized (all time) |
 | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-04 | 29 | BTCUSDT long 5x | 13/18 | 55,883.43 | 0.0234 | 35 | 35 | 0 | +23.19 USDT |
 | 2026-12-03 | 28 | BTCUSDT long 5x | 6/18 | 60,001.36 | 0.0066 | 35 | 35 | 0 | +23.19 USDT |
 | 2026-12-02 | 27 | BTCUSDT long 5x | 6/18 | 60,447.57 | 0.0066 | 34 | 34 | 0 | +22.23 USDT |
 | 2026-12-01 | 26 | BTCUSDT long 5x | 2/18 | 60,507.6 | 0.0024 | 24 | 24 | 0 | +18.11 USDT |
