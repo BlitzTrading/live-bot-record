@@ -30,3 +30,4 @@ date,day,checked_at,exchange,symbol,side,leverage,step,avg_entry,size_btc,cycles
 2026-12-04,29,13:41,Gate,BTCUSDT,long,5,13/18,55883.43,0.0234,35,35,0,23.19,
 2026-12-05,30,13:41,Gate,BTCUSDT,long,5,17/18,47869.11,0.1017,35,35,0,23.19,
 2026-12-06,31,13:41,Gate,BTCUSDT,long,5,17/18,47869.11,0.1017,35,35,0,23.19,
+2026-12-07,32,13:41,Gate,BTCUSDT,long,5,17/18,47869.11,0.1017,35,35,0,23.19,
