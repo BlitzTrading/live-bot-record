@@ -12,12 +12,13 @@ Two [Blitz](https://www.blitz-trading.com/?utm_source=github&utm_medium=repo&utm
 ## SKHY bot (English stream)
 
 <!-- RECORD:START -->
-**Day 145** · last snapshot 2026-12-25 13:40 KST
+**Day 146** · last snapshot 2026-12-26 13:41 KST
 
 ![Unrealized P&L chart](chart.svg)
 
 | Date (KST) | Day | Position | Step | Avg entry | Price | Unrealized | Liquidation | TPs (7d) | Realized (7d) |
 | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-26 | 146 | SKHYUSDT long 5x | 4/10 | 125.12 | 123.95 | -13.09 USDT (-4.6%) | — | 24 | +31.79 USDT |
 | 2026-12-25 | 145 | SKHYUSDT long 5x | 3/10 | 126.12 | 124.91 | -8.32 USDT (-4.7%) | — | 24 | +31.79 USDT |
 | 2026-12-24 | 144 | SKHYUSDT long 5x | 3/10 | 126.81 | 125.82 | -6.83 USDT (-3.9%) | — | 29 | +41.20 USDT |
 | 2026-12-23 | 143 | SKHYUSDT long 5x | 3/10 | 126.73 | 125.48 | -8.62 USDT (-4.9%) | — | 60 | +59.28 USDT |
