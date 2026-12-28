@@ -75,3 +75,4 @@ date,day,checked_at,exchange,symbol,side,leverage,step,avg_entry,price,unrealize
 2026-12-25,145,13:40,Gate,SKHYUSDT,long,5,3/10,126.12,124.91,-8.32,-4.74,,24,31.79,
 2026-12-26,146,13:41,Gate,SKHYUSDT,long,5,4/10,125.12,123.95,-13.09,-4.58,,24,31.79,
 2026-12-27,147,13:40,Gate,SKHYUSDT,long,5,4/10,125.12,123.75,-15.25,-5.34,,22,29.14,
+2026-12-28,148,13:40,Gate,SKHYUSDT,long,5,4/10,123.23,122.28,-10.98,-3.85,,13,20.46,
