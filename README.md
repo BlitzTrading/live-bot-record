@@ -102,6 +102,8 @@ Two [Blitz](https://www.blitz-trading.com/?utm_source=github&utm_medium=repo&utm
 
 BTCUSDT 5x long, 18-step ladder, +1.5% take-profit, no stop-loss. Read once a day from the bot's Blitz dashboard, the same screen the [Spanish 24/7 stream](https://www.youtube.com/@BlitzCriptoES/live) shows (the stream started on 10 Nov 2026; earlier rows were read from the dashboard directly). Counts and realized P&L are all-time since Day 1.
 
+**28 Dec 2026 (KST): the strategy on this account was changed to Bitcoin Optimized.** The day count, cycles and realized P&L continue for the account, across both strategies.
+
 <!-- BTC:START -->
 **Day 54** · last snapshot 2026-12-29 13:53 KST
 
