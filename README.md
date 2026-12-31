@@ -107,10 +107,11 @@ BTCUSDT 5x long, 18-step ladder, +2.5% take-profit on margin (+1.5% before 28 De
 **28 Dec 2026 (KST): the strategy on this account was changed to Bitcoin Optimized.** The day count, cycles and realized P&L continue for the account, across both strategies.
 
 <!-- BTC:START -->
-**Day 55** · last snapshot 2026-12-30 13:41 KST
+**Day 56** · last snapshot 2026-12-31 13:40 KST
 
 | Date (KST) | Day | Position | Step | Avg entry | Size (BTC) | Cycles closed | TPs | SLs | Realized (all time) |
 | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-31 | 56 | BTCUSDT long 5x | 2/18 | 51,520.68 | 0.0042 | 219 | 219 | 0 | +110.55 USDT |
 | 2026-12-30 | 55 | BTCUSDT long 5x | 4/18 | 49,465.42 | 0.0087 | 213 | 213 | 0 | +105.70 USDT |
 | 2026-12-29 | 54 | BTCUSDT long 5x | 4/18 | 49,465.42 | 0.0087 | 213 | 213 | 0 | +105.70 USDT |
 | 2026-12-28 | 53 | BTCUSDT long 5x | 4/18 | 49,465.42 | 0.0087 | 213 | 213 | 0 | +105.70 USDT |
