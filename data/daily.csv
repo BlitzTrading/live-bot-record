@@ -79,3 +79,4 @@ date,day,checked_at,exchange,symbol,side,leverage,step,avg_entry,price,unrealize
 2026-12-29,149,13:52,Gate,SKHYUSDT,long,5,2/10,123.27,122.5,-6.87,-3.08,,18,38.5,Corrected the same day: the first reading at 13:40 used a Gate panel that had stopped refreshing and missed the second buy (it showed avg entry 123.93 and -6.04 USDT)
 2026-12-30,150,13:40,Gate,SKHYUSDT,long,5,4/10,121.29,116.99,-96.32,-17.66,,9,25.41,
 2026-12-31,151,13:40,Gate,SKHYUSDT,long,5,5/10,119.71,117.11,-81.17,-10.74,,7,22.75,
+2027-01-01,152,13:40,Gate,SKHYUSDT,long,5,5/10,119.71,116.3,-106.97,-14.15,,7,22.75,
